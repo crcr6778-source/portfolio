@@ -1,0 +1,327 @@
+{
+  "updated": "2026-12-07",
+  "name": "محمد الحسين",
+  "role": "Media Buyer & Performance Marketer",
+  "intro": "أدير حملات مدفوعة لمتاجر إلكترونية في السعودية والإمارات على Meta وSnapchat وTikTok وGoogle، والمقياس عندي هو المبيعات مو المشاهدات. كل رقم في هالصفحة مأخوذ من تسجيل شاشة للداشبورد الحقيقي.",
+  "platforms": [
+    "Meta",
+    "Snapchat",
+    "TikTok",
+    "Google Ads",
+    "Shopify",
+    "Salla"
+  ],
+  "hero": [
+    {
+      "value": "1.01M",
+      "unit": "SAR",
+      "label": "مبيعات متجر واحد على سلة خلال 30 يوم"
+    },
+    {
+      "value": "49.98M",
+      "unit": "",
+      "label": "ظهور على TikTok بإنفاق 437K ريال"
+    },
+    {
+      "value": "12.78x",
+      "unit": "",
+      "label": "أعلى ROAS لمجموعة إعلانية على Meta"
+    },
+    {
+      "value": "+50",
+      "unit": "",
+      "label": "براند اشتغلت معها"
+    }
+  ],
+  "cases": [
+    {
+      "id": "salla-1m",
+      "platform": "Salla",
+      "title": "مليون ريال مبيعات في 30 يوم",
+      "brand": "متجر إلكتروني على سلة",
+      "period": "18 Oct – 17 Nov 2026",
+      "video": "media/salla-1m.mp4",
+      "poster": "media/salla-1m.jpg",
+      "metrics": [
+        {
+          "k": "إجمالي المبيعات",
+          "v": "1.01M SAR",
+          "d": "+4.22%"
+        },
+        {
+          "k": "عدد الطلبات",
+          "v": "3.25K"
+        }
+      ]
+    },
+    {
+      "id": "meta-roas",
+      "platform": "Meta",
+      "title": "ROAS 12.78x على أقوى Ad Set",
+      "brand": "Ads Manager — متجر إلكتروني",
+      "period": "",
+      "video": "media/meta-roas.mp4",
+      "poster": "media/meta-roas.jpg",
+      "metrics": [
+        {
+          "k": "Purchases",
+          "v": "602"
+        },
+        {
+          "k": "Purchase value",
+          "v": "200,961.98 SAR"
+        },
+        {
+          "k": "ROAS",
+          "v": "12.78x"
+        },
+        {
+          "k": "Cost per purchase",
+          "v": "26.12 SAR"
+        }
+      ]
+    },
+    {
+      "id": "salla-824k",
+      "platform": "Salla",
+      "title": "823.99K ريال في شهر واحد",
+      "brand": "متجر إلكتروني على سلة",
+      "period": "9 Aug – 8 Sep 2026",
+      "video": "media/salla-824k.mp4",
+      "poster": "media/salla-824k.jpg",
+      "metrics": [
+        {
+          "k": "إجمالي المبيعات",
+          "v": "823.99K SAR",
+          "d": "+15.03%"
+        },
+        {
+          "k": "معدل تكرار الشراء",
+          "v": "6.7%",
+          "d": "+3.57%"
+        }
+      ]
+    },
+    {
+      "id": "shopify-434k",
+      "platform": "Shopify",
+      "title": "نمو 1.2K% في المبيعات خلال شهرين",
+      "brand": "متجر إلكتروني — السوق الإماراتي",
+      "period": "1 Jan – 28 Feb 2026",
+      "video": "media/shopify-434k.mp4",
+      "poster": "media/shopify-434k.jpg",
+      "metrics": [
+        {
+          "k": "Total sales",
+          "v": "AED 434,369.40",
+          "d": "+1.2K%"
+        },
+        {
+          "k": "Net sales",
+          "v": "AED 418,112.40"
+        },
+        {
+          "k": "Orders",
+          "v": "815",
+          "d": "+1.1K%"
+        }
+      ]
+    },
+    {
+      "id": "snap-roas844",
+      "platform": "Snapchat",
+      "title": "ROAS 8.44x على سناب في شهر",
+      "brand": "متجر إلكتروني",
+      "period": "1 – 30 Sep 2026",
+      "video": "media/snap-roas844.mp4",
+      "poster": "media/snap-roas844.jpg",
+      "metrics": [
+        {
+          "k": "Purchase value",
+          "v": "77,037.97 SAR",
+          "d": "+34.26%"
+        },
+        {
+          "k": "Spend",
+          "v": "9,131.96 SAR"
+        },
+        {
+          "k": "ROAS",
+          "v": "8.44x"
+        },
+        {
+          "k": "Purchases",
+          "v": "318",
+          "d": "+93.9%"
+        }
+      ]
+    },
+    {
+      "id": "tiktok-50m",
+      "platform": "TikTok",
+      "title": "50 مليون ظهور وإدارة 437K ريال إنفاق",
+      "brand": "حملات TikTok لمتجر إلكتروني",
+      "period": "من 25 Mar 2026",
+      "video": "media/tiktok-50m.mp4",
+      "poster": "media/tiktok-50m.jpg",
+      "metrics": [
+        {
+          "k": "Impressions",
+          "v": "49,983,748"
+        },
+        {
+          "k": "Spend",
+          "v": "437,169.96 SAR"
+        },
+        {
+          "k": "CPM",
+          "v": "8.75 SAR"
+        },
+        {
+          "k": "CPC",
+          "v": "0.84 SAR"
+        }
+      ]
+    },
+    {
+      "id": "shopify-293k",
+      "platform": "Shopify",
+      "title": "293K ريال مبيعات و418 طلب",
+      "brand": "متجر على Shopify",
+      "period": "",
+      "video": "media/shopify-293k.mp4",
+      "poster": "media/shopify-293k.jpg",
+      "metrics": [
+        {
+          "k": "Total sales",
+          "v": "SAR 293,219.40"
+        },
+        {
+          "k": "Gross sales",
+          "v": "SAR 280,628.79"
+        },
+        {
+          "k": "Orders",
+          "v": "418"
+        }
+      ]
+    },
+    {
+      "id": "snap-99k",
+      "platform": "Snapchat",
+      "title": "99K ريال من 23K إنفاق",
+      "brand": "حملة سناب طويلة المدى",
+      "period": "16 Oct 2025 – 18 Mar 2026",
+      "video": "media/snap-99k.mp4",
+      "poster": "media/snap-99k.jpg",
+      "metrics": [
+        {
+          "k": "Purchase value",
+          "v": "99,340.90 SAR"
+        },
+        {
+          "k": "Spend",
+          "v": "23,490.33 SAR"
+        },
+        {
+          "k": "Purchases",
+          "v": "408"
+        }
+      ]
+    },
+    {
+      "id": "snap-roas583",
+      "platform": "Snapchat",
+      "title": "ROAS 5.83x في موسم نهاية السنة",
+      "brand": "متجر إلكتروني",
+      "period": "27 Oct – 31 Dec 2025",
+      "video": "media/snap-roas583.mp4",
+      "poster": "media/snap-roas583.jpg",
+      "metrics": [
+        {
+          "k": "Purchase value",
+          "v": "46,007.11 SAR"
+        },
+        {
+          "k": "Spend",
+          "v": "7,889.43 SAR"
+        },
+        {
+          "k": "ROAS",
+          "v": "5.83x"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "img": "media/google-756k.png",
+      "platform": "Google Ads",
+      "title": "756K قيمة تحويلات من 101K إنفاق",
+      "metrics": [
+        {
+          "k": "قيمة التحويلات",
+          "v": "756K SAR"
+        },
+        {
+          "k": "التحويلات",
+          "v": "2.43K"
+        },
+        {
+          "k": "تكلفة التحويل",
+          "v": "41.69 SAR"
+        },
+        {
+          "k": "التكلفة",
+          "v": "101K SAR"
+        }
+      ]
+    },
+    {
+      "img": "media/shopify-201k.png",
+      "platform": "Shopify",
+      "title": "AED 201K خلال 4 شهور",
+      "period": "1 Feb – 31 May 2026",
+      "metrics": [
+        {
+          "k": "Total sales",
+          "v": "AED 201,229.84"
+        },
+        {
+          "k": "Orders",
+          "v": "412"
+        },
+        {
+          "k": "Returning customers",
+          "v": "6.76%"
+        }
+      ]
+    },
+    {
+      "img": "media/shopify-112k.png",
+      "platform": "Shopify",
+      "title": "AED 112K في 8 أسابيع",
+      "period": "7 Mar – 30 Apr 2026",
+      "metrics": [
+        {
+          "k": "Total sales",
+          "v": "AED 112,781.15"
+        },
+        {
+          "k": "Orders",
+          "v": "238"
+        },
+        {
+          "k": "Returning customers",
+          "v": "7.26%"
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "tiktok": "https://www.tiktok.com/@.marketing29",
+    "tiktokHandle": "@.marketing29",
+    "instagram": "https://www.instagram.com/muhammad77m99",
+    "instagramHandle": "@muhammad77m99"
+  }
+}

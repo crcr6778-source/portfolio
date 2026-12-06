@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Al-Hussein Portfolio</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Al-Hussein Portfolio">
+<meta property="og:image" content="https://crcr6778-source.github.io/portfolio/results/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://crcr6778-source.github.io/portfolio/results/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://crcr6778-source.github.io/portfolio/results/thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, cinematic, white-gallery; numbers speak, words stay short
+   IDEA: a gallery wall of verified receipts — each case is a framed proof clip with its figures beside it
+   PICTURE: the hero numbers set huge, then 9:16 proof clips as the gallery
+   COLOUR and TYPE: pure white, near-black ink, one electric blue accent; IBM Plex Sans Arabic + Inter Tight for figures
+   LAYOUT: hero band of figures, platform row, case grid, screenshot proofs, contact footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0d10);--ink:light-dark(#0d0e12,#f2f3f5);--mute:light-dark(#6b6f78,#9a9fa9);--line:light-dark(#ececef,#22252b);--card:light-dark(#f7f7f8,#15171c);--acc:#0a5cff;--up:light-dark(#0b7a43,#4fd18b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.num{font-family:"Inter Tight","IBM Plex Sans Arabic",sans-serif;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding-top:clamp(40px,7vw,96px);border-bottom:1px solid var(--line)}
+.who{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.who h1{font-size:clamp(32px,5vw,52px);font-weight:700}
+.role{font-family:"Inter Tight",sans-serif;font-weight:500;color:var(--mute);font-size:17px;direction:ltr}
+.intro{max-width:62ch;color:var(--mute);font-size:17px;margin:14px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(32px,5vw,64px);border-top:1px solid var(--line)}
+.kpi{padding:22px 0 26px;padding-inline-end:20px;border-inline-start:1px solid var(--line);padding-inline-start:20px}
+.kpi:first-child{border-inline-start:0;padding-inline-start:0}
+.kpi b{display:block;font-size:clamp(38px,5.4vw,68px);font-weight:800;line-height:1;letter-spacing:-.02em;text-align:right}
+.kpi b small{font-size:.32em;font-weight:700;color:var(--mute);margin-inline-start:6px;letter-spacing:0}
+.kpi span{display:block;margin-top:10px;color:var(--mute);font-size:15px;line-height:1.45}
+.kpi:nth-child(1) b{color:var(--acc)}
+.plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;padding-bottom:4px}
+.plat{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:14px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;direction:ltr}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){border-inline-start:0;padding-inline-start:0}.kpi:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div class="who"><h1 id="name">محمد الحسين</h1><span class="role" id="role">Media Buyer &amp; Performance Marketer</span></div>
+  <p class="intro" id="intro"></p>
+  <div class="kpis" id="kpis"></div>
+  <div class="plats" id="plats" aria-label="المنصات"></div>
+</div></header>
+
+<style>
+.sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 24px;margin-bottom:28px}
+.sec-h h2{font-size:clamp(26px,3.4vw,38px);font-weight:700}
+.sec-h p{margin:0;color:var(--mute);max-width:52ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filters button{font:500 14px "Inter Tight","IBM Plex Sans Arabic",sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button:focus-visible,.shot button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:clamp(18px,2.4vw,32px)}
+.case{display:flex;flex-direction:column;gap:14px}
+.frame{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(0,0,0,.35)}
+.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.tag{position:absolute;top:12px;inset-inline-start:12px;z-index:1;font:600 12px "Inter Tight",sans-serif;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.92);color:#0d0e12;direction:ltr;pointer-events:none}
+.case h3{font-size:20px;font-weight:700}
+.meta{color:var(--mute);font-size:14px;margin-top:2px}
+.meta .num{font-size:13px}
+.mx{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.mx li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.mx li span:first-child{color:var(--mute)}
+.mx .v{font-weight:700;text-align:left}
+.mx .d{color:var(--up);font-weight:600;font-size:13px;margin-inline-end:8px}
+</style>
+<main class="band"><div class="wrap">
+  <div class="sec-h"><h2>نتائج من الداشبورد مباشرة</h2><p>كل مقطع تسجيل شاشة للوحة التحكم الأصلية، شغّله وشوف الرقم بنفسك.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="فلترة حسب المنصة"></div>
+  <div class="grid" id="cases"><p class="meta">جاري تحميل النتائج…</p></div>
+</div></main>
+
+<style>
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:clamp(18px,2.4vw,32px)}
+.shot button{display:block;width:100%;padding:0;border:0;background:var(--card);border-radius:14px;overflow:hidden;cursor:zoom-in;aspect-ratio:16/9}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.shot h3{font-size:19px;margin-top:14px}
+.shot .mx{margin-top:10px}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1400px)}
+dialog::backdrop{background:rgba(8,9,12,.82)}
+dialog img{max-width:100%;max-height:88vh;border-radius:12px;display:block}
+dialog form{text-align:center;margin-top:12px}
+dialog button{font:600 15px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:0 22px;border-radius:999px;border:0;background:#fff;color:#0d0e12;cursor:pointer}
+</style>
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="sec-h"><h2>لقطات إضافية</h2><p>اضغط على الصورة لتكبيرها.</p></div>
+  <div class="shots" id="shots"></div>
+</div></section>
+<dialog id="zoom"><img id="zoomImg" alt=""><form method="dialog"><button>إغلاق</button></form></dialog>
+
+<style>
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer h2{font-size:clamp(24px,3vw,34px)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500}
+.links a.pri{background:var(--ink);color:var(--bg)}
+.follow{margin:10px 0 0;color:var(--mute);font-size:17px;max-width:52ch}
+.upd{width:100%;color:var(--mute);font-size:13px;margin:0}
+</style>
+<footer class="band"><div class="wrap">
+  <div><h2>خلنا نكبّر مبيعاتك</h2>
+  <p class="follow">تقدر تتابعني على منصات التواصل الاجتماعي، أنزل فيها أغلب النجاحات اللي نحققها مع شركائنا.</p></div>
+  <div class="links" id="links"></div>
+  <p class="upd">آخر تحديث للأرقام: <span class="num" id="upd"></span></p>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const $=id=>document.getElementById(id);
+const mx=list=>`<ul class="mx">${(list||[]).map(m=>`<li><span>${esc(m.k)}</span><span>${m.d?`<span class="d num">${esc(m.d)}</span>`:''}<span class="v num">${esc(m.v)}</span></span></li>`).join('')}</ul>`;
+let D=null,cur='الكل';
+function cases(){
+  const list=D.cases.filter(c=>cur==='الكل'||c.platform===cur);
+  $('cases').innerHTML=list.map(c=>`<article class="case">
+    <div class="frame"><span class="tag">${esc(c.platform)}</span>
+      <video src="${esc(c.video)}" poster="${esc(c.poster)}" controls muted playsinline loop preload="none" aria-label="${esc(c.title)}"></video></div>
+    <div><h3>${esc(c.title)}</h3><div class="meta">${esc(c.brand)}${c.period?` · <span class="num">${esc(c.period)}</span>`:''}</div></div>
+    ${mx(c.metrics)}</article>`).join('');
+}
+function filters(){
+  const ps=['الكل',...new Set(D.cases.map(c=>c.platform))];
+  $('filters').innerHTML=ps.map(p=>`<button type="button" data-p="${esc(p)}" aria-pressed="${p===cur}">${esc(p)}</button>`).join('');
+}
+function render(){
+  $('name').textContent=D.name;$('role').textContent=D.role;$('intro').textContent=D.intro;
+  $('kpis').innerHTML=D.hero.map(h=>`<div class="kpi"><b class="num">${esc(h.value)}${h.unit?`<small>${esc(h.unit)}</small>`:''}</b><span>${esc(h.label)}</span></div>`).join('');
+  $('plats').innerHTML=D.platforms.map(p=>`<span class="plat">${esc(p)}</span>`).join('');
+  filters();cases();
+  $('shots').innerHTML=D.shots.map((s,i)=>`<article class="shot"><button type="button" data-i="${i}" aria-label="تكبير ${esc(s.title)}"><img src="${esc(s.img)}" alt="${esc(s.title)}" loading="lazy"></button>
+    <h3>${esc(s.title)}</h3><div class="meta">${esc(s.platform)}${s.period?` · <span class="num">${esc(s.period)}</span>`:''}</div>${mx(s.metrics)}</article>`).join('');
+  const c=D.contact||{};
+  $('links').innerHTML=`${c.portfolio?`<a class="pri" href="${esc(c.portfolio)}">البورتفوليو</a>`:''}${c.tiktok?`<a class="${c.portfolio?'':'pri'}" href="${esc(c.tiktok)}">TikTok&nbsp;<span class="num">${esc(c.tiktokHandle||'')}</span></a>`:''}${c.instagram?`<a href="${esc(c.instagram)}">Instagram&nbsp;<span class="num">${esc(c.instagramHandle||'')}</span></a>`:''}`;
+  $('upd').textContent=D.updated;
+}
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.p;filters();cases();});
+$('cases').addEventListener('play',e=>{document.querySelectorAll('#cases video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+$('shots').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=D.shots[+b.dataset.i];$('zoomImg').src=s.img;$('zoomImg').alt=s.title;$('zoom').showModal();});
+$('zoom').addEventListener('click',e=>{if(e.target.id==='zoom')$('zoom').close()});
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$('cases').innerHTML='<p class="meta">تعذّر تحميل البيانات، حدّث الصفحة.</p>'});
+}
+</script>
+</body>
+</html>
