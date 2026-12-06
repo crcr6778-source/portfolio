@@ -6,12 +6,12 @@
 <title>Muhammad Al-Hussein Portfolio</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muhammad Al-Hussein Portfolio">
-<meta property="og:image" content="https://crcr6778-source.github.io/portfolio/results/thumb.jpg">
+<meta property="og:image" content="https://crcr6778-source.github.io/portfolio/results/thumb.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://crcr6778-source.github.io/portfolio/results/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://crcr6778-source.github.io/portfolio/results/thumb.jpg">
+<meta name="twitter:image" content="https://crcr6778-source.github.io/portfolio/results/thumb.jpg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter+Tight:wght@500;700;800&display=swap" rel="stylesheet">
@@ -73,6 +73,15 @@ h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}
 .frame.stat{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);text-align:center;padding:24px}
 .frame.stat b{font-size:clamp(44px,5vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1}
 .frame.stat>span:last-child{font-size:17px;opacity:.75}
+.feat{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(18px,2.4vw,28px);border-radius:22px;background:var(--card);border:1px solid var(--line);margin-bottom:36px}
+.feat button{display:block;padding:0;border:0;background:#fff;border-radius:14px;overflow:hidden;cursor:zoom-in;box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.feat img{width:100%;display:block}
+.feat .tag{position:static;display:inline-block;margin-bottom:12px}
+.feat .bigr{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:6px 0 4px}
+.feat .bigr b{font-size:clamp(48px,6vw,80px);font-weight:800;line-height:1;color:var(--acc);letter-spacing:-.02em}
+.feat .bigr span{color:var(--mute);font-family:"Inter Tight",sans-serif}
+.feat h3{font-size:clamp(20px,2.2vw,26px)}
+@media(max-width:760px){.feat{grid-template-columns:1fr}}
 .case h3{font-size:20px;font-weight:700}
 .meta{color:var(--mute);font-size:14px;margin-top:2px}
 .meta .num{font-size:13px}
@@ -84,6 +93,7 @@ h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}
 </style>
 <main class="band"><div class="wrap">
   <div class="sec-h"><h2>نتائج من الداشبورد مباشرة</h2><p>كل مقطع تسجيل شاشة للوحة التحكم الأصلية، شغّله وشوف الرقم بنفسك.</p></div>
+  <div id="feat"></div>
   <div class="filters" id="filters" role="group" aria-label="فلترة حسب المنصة"></div>
   <div class="grid" id="cases"><p class="meta">جاري تحميل النتائج…</p></div>
 </div></main>
@@ -146,6 +156,11 @@ function render(){
   $('name').textContent=D.name;$('role').textContent=D.role;$('intro').textContent=D.intro;
   $('kpis').innerHTML=D.hero.map(h=>`<div class="kpi"><b class="num">${esc(h.value)}${h.unit?`<small>${esc(h.unit)}</small>`:''}</b><span>${esc(h.label)}</span></div>`).join('');
   $('plats').innerHTML=D.platforms.map(p=>`<span class="plat">${esc(p)}</span>`).join('');
+  const f=D.featured;
+  $('feat').innerHTML=f?`<article class="feat"><button type="button" id="featImg" aria-label="تكبير ${esc(f.title)}"><img src="${esc(f.img)}" alt="${esc(f.title)}"></button>
+    <div><span class="tag">${esc(f.platform)} · أحدث النتائج</span><h3>${esc(f.title)}</h3>${f.period?`<div class="meta"><span class="num">${esc(f.period)}</span></div>`:''}
+    <div class="bigr"><b class="num">${esc(f.big)}</b><span>${esc(f.bigLabel)}</span></div>${mx(f.metrics)}</div></article>`:'';
+  if(f)$('featImg').addEventListener('click',()=>{$('zoomImg').src=f.img;$('zoomImg').alt=f.title;$('zoom').showModal();});
   filters();cases();
   $('shots').innerHTML=D.shots.map((s,i)=>`<article class="shot"><button type="button" data-i="${i}" aria-label="تكبير ${esc(s.title)}"><img src="${esc(s.img)}" alt="${esc(s.title)}" loading="lazy"></button>
     <h3>${esc(s.title)}</h3><div class="meta">${esc(s.platform)}${s.period?` · <span class="num">${esc(s.period)}</span>`:''}</div>${mx(s.metrics)}</article>`).join('');

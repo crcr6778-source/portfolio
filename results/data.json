@@ -18,9 +18,9 @@
       "label": "مبيعات متجر واحد على سلة خلال 30 يوم"
     },
     {
-      "value": "49.98M",
+      "value": "11.19x",
       "unit": "",
-      "label": "ظهور على TikTok بإنفاق 437K ريال"
+      "label": "ROAS على سناب: 565K مبيعات من 50K إنفاق"
     },
     {
       "value": "12.78x",
@@ -354,5 +354,31 @@
     "tiktokHandle": "@.marketing29",
     "instagram": "https://www.instagram.com/muhammad77m99",
     "instagramHandle": "@muhammad77m99"
+  },
+  "featured": {
+    "platform": "Snapchat",
+    "title": "565K ريال مبيعات من 50K إنفاق على سناب",
+    "period": "12 Aug 2025 – 7 Dec 2026",
+    "img": "media/snap-566k.png",
+    "big": "11.19x",
+    "bigLabel": "Purchase ROAS",
+    "metrics": [
+      {
+        "k": "Total purchase value",
+        "v": "565,938.65 SAR"
+      },
+      {
+        "k": "Amount spent",
+        "v": "50,567.71 SAR"
+      },
+      {
+        "k": "Purchases",
+        "v": "1,889"
+      },
+      {
+        "k": "Adds to cart",
+        "v": "12,376"
+      }
+    ]
   }
 }
