@@ -82,6 +82,37 @@
       ]
     },
     {
+      "id": "tiktok-578k",
+      "platform": "TikTok",
+      "title": "577K ريال مبيعات من 146K إنفاق",
+      "brand": "حملات TikTok لمتجر إلكتروني",
+      "period": "",
+      "video": "media/tiktok-578k.mp4",
+      "poster": "media/tiktok-578k.jpg",
+      "metrics": [
+        {
+          "k": "Purchase value (CTA)",
+          "v": "577,956.13 SAR"
+        },
+        {
+          "k": "Spend",
+          "v": "146,947.99 SAR"
+        },
+        {
+          "k": "ROAS",
+          "v": "3.93x"
+        },
+        {
+          "k": "Cost per conversion",
+          "v": "6.28 SAR"
+        },
+        {
+          "k": "CPM",
+          "v": "7.50 SAR"
+        }
+      ]
+    },
+    {
       "id": "salla-824k",
       "platform": "Salla",
       "title": "823.99K ريال في شهر واحد",
@@ -157,33 +188,6 @@
       ]
     },
     {
-      "id": "tiktok-50m",
-      "platform": "TikTok",
-      "title": "50 مليون ظهور وإدارة 437K ريال إنفاق",
-      "brand": "حملات TikTok لمتجر إلكتروني",
-      "period": "من 25 Mar 2026",
-      "video": "media/tiktok-50m.mp4",
-      "poster": "media/tiktok-50m.jpg",
-      "metrics": [
-        {
-          "k": "Impressions",
-          "v": "49,983,748"
-        },
-        {
-          "k": "Spend",
-          "v": "437,169.96 SAR"
-        },
-        {
-          "k": "CPM",
-          "v": "8.75 SAR"
-        },
-        {
-          "k": "CPC",
-          "v": "0.84 SAR"
-        }
-      ]
-    },
-    {
       "id": "shopify-293k",
       "platform": "Shopify",
       "title": "293K ريال مبيعات و418 طلب",
@@ -251,6 +255,33 @@
           "v": "5.83x"
         }
       ]
+    },
+    {
+      "id": "tiktok-50m",
+      "platform": "TikTok",
+      "title": "50 مليون ظهور وإدارة 437K ريال إنفاق",
+      "brand": "حملات TikTok لمتجر إلكتروني",
+      "period": "من 25 Mar 2026",
+      "metrics": [
+        {
+          "k": "Impressions",
+          "v": "49,983,748"
+        },
+        {
+          "k": "Spend",
+          "v": "437,169.96 SAR"
+        },
+        {
+          "k": "CPM",
+          "v": "8.75 SAR"
+        },
+        {
+          "k": "CPC",
+          "v": "0.84 SAR"
+        }
+      ],
+      "big": "49.98M",
+      "bigLabel": "ظهور على TikTok"
     }
   ],
   "shots": [
